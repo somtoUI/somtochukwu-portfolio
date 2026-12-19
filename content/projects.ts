@@ -1,0 +1,249 @@
+/**
+ * YOUR PROJECTS
+ * Images: drop files into /public/images/projects/<slug>/
+ *   cover.png|jpg|webp      the preview on the homepage and case study
+ *   screen-1.png ... 6      extra screens on the case-study page
+ * No code change needed. Restart `npm run dev` or redeploy.
+ */
+export type Section = {
+  heading: string;
+  /** Leave empty until you have something real to say. */
+  body: string;
+  /** Shown only as a prompt to you while body is empty. */
+  prompt: string;
+};
+
+export type Project = {
+  slug: string;
+  name: string;
+  kind: string;
+  context: string;
+  summary: string;
+  /** What the product does or covers. */
+  features: string[];
+  /** Methods used. Only list work you actually did. */
+  process: string[];
+  prototypeUrl: string;
+  /** Preview background colour. */
+  tone: "cobalt" | "ink" | "stone" | "charcoal";
+  sections: Section[];
+  /** Optional supporting visual galleries, populated from the project image folder. */
+  galleries?: { title: string; description: string; prefix: string }[];
+};
+
+const standardSections = (): Section[] => [
+  { heading: "The problem", body: "", prompt: "Who is this for, and what is hard for them today?" },
+  { heading: "My role", body: "", prompt: "What did you personally do? Who else was involved, and how long did it take?" },
+  { heading: "Research and insights", body: "", prompt: "What did you look at or ask, and what did you learn? Leave out if you did no research." },
+  { heading: "Design decisions", body: "", prompt: "Two or three choices you made, the options you rejected, and why." },
+  { heading: "Outcome", body: "", prompt: "What was delivered? Add results only if you measured them." },
+  { heading: "What I would do next", body: "", prompt: "What you learned and would change." },
+];
+
+export const projects: Project[] = [
+  {
+    slug: "futaid",
+    name: "FUTAID",
+    kind: "Student healthcare and telemedicine app",
+    context: "Commissioned project",
+    summary:
+  "A campus-focused healthcare platform designed for FUTO students, providing AI-assisted initial symptom guidance and convenient access to doctors at the university's medical centre.",
+    features: [
+  "AI-assisted symptom checker",
+  "AI-supported medical specialty recommendations",
+  "Doctor discovery and profiles",
+  "Appointment booking and scheduling",
+  "Physical and virtual consultations",
+  "In-app doctor messaging",
+  "Medication and appointment reminders",
+  "First aid guides",
+  "Healthcare articles and videos",
+  "Emergency support",
+  "Health tracking",
+  "Free and premium subscription plans",
+],
+    process: [
+  "User research",
+  "Competitive analysis",
+  "Information architecture",
+  "User flows",
+  "Wireframing",
+  "High-fidelity UI design",
+  "Interactive prototyping",
+],
+    prototypeUrl: "https://www.figma.com/proto/vxlMl95gr7kZDEEltGv7R5/FUTAID?page-id=39%3A8496&node-id=619-7482&p=f&viewport=667%2C-6284%2C0.27&t=RZ9CpVEPV7Xhxq65-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=619%3A7482&show-proto-sidebar=1",
+    tone: "cobalt",
+    galleries: [
+      {
+        title: "Information architecture",
+        description: "The information architecture mapped the main sections of FUTAID and the key paths students could take through the experience.",
+        prefix: "ia",
+      },
+      {
+        title: "Early paper wireframes",
+        description: "I began with rough paper sketches to explore screen layouts, content hierarchy and the steps within key user journeys before moving into the final interface design.",
+        prefix: "wireframe",
+      },
+    ],
+    sections: [
+  {
+    heading: "The problem",
+    body: "Accessing timely healthcare can be challenging for students at the Federal University of Technology, Owerri (FUTO).\n\nMy research identified difficulty accessing doctors and prolonged waiting times at the university's medical centre as significant challenges. In some instances, students could spend considerable time waiting without eventually receiving the medical attention they needed.\n\nThere were also challenges around accessing convenient healthcare information and arranging consultations with available medical professionals.\n\nFUTAID was conceived to improve this experience through a campus-focused digital platform that connects students to healthcare services at FUTO Medical Centre. The platform brings initial AI-assisted symptom guidance, doctor discovery and consultation booking into one experience.",
+    prompt: "",
+  },
+ {
+  heading: "My role",
+  body: "I worked as the sole UI/UX Designer on FUTAID, handling the project from initial requirements gathering to final prototype delivery. I worked directly with the student clients to understand their expectations, explore the healthcare challenges they wanted to address, and translate their requirements into a structured digital experience.\n\nMy responsibilities covered user research, competitive analysis, information architecture, user flows, wireframing, high-fidelity interface design, and interactive prototyping. I also incorporated client feedback throughout the design process and delivered a complete, interactive Figma prototype containing the major screens and user interactions.",
+  prompt: "",
+},
+  {
+  heading: "Research and insights",
+  body: "I conducted primary research using a Google Forms questionnaire to gather insights into students' healthcare experiences, challenges and expectations at FUTO Medical Centre.\n\nThe responses highlighted recurring concerns around difficulty accessing doctors, prolonged waiting times, and the inconvenience of seeking medical attention. These insights helped establish the key problems the product needed to address.\n\nI also carried out competitive analysis by studying existing healthcare and telemedicine applications to understand how similar platforms approached doctor discovery, appointment booking and digital healthcare access. The findings informed the structure and direction of FUTAID's proposed experience.",
+  prompt: "",
+},
+  {
+  heading: "Design decisions",
+  body: "One of the central design decisions was creating a connected healthcare experience rather than treating each feature as an isolated service.\n\nAI-assisted guidance was designed to help students understand their symptoms and receive relevant initial health information. Where appropriate, the assistant recommends a medical specialty and provides a direct action to continue to doctor booking. This reduces the steps between identifying a health concern and finding professional medical assistance.\n\nThe doctor discovery experience was structured around medical specialties and availability. Students can explore available doctors at FUTO Medical Centre, review their profiles, check appointment dates and choose between physical and virtual consultations.\n\nAccessibility was also an important consideration in the emergency support experience. A floating emergency shortcut on the home dashboard provides quick access to ambulance services, fire service, campus security and FUTO clinics. Selecting a service initiates a call to its relevant contact number, making emergency assistance accessible without navigating through multiple screens.\n\nI also translated the clients' proposed subscription model into a structured plan-selection interface. The design presents Free, Monthly, Quarterly and Annual options in a clear comparison layout, helping students understand which features are included in each plan before making a selection.",
+  prompt: "",
+},
+  {
+    heading: "Outcome",
+    body: "The final outcome was a complete interactive prototype of FUTAID, built in Figma. The prototype included the major screens and user interactions, demonstrating the end-to-end experience from symptom guidance to doctor discovery and consultation booking.\n\nThe design successfully addressed the identified challenges by providing a connected healthcare experience that reduces friction for students seeking medical assistance. The AI-assisted guidance, structured doctor discovery, and accessible emergency support were key features that improved the overall usability and effectiveness of the platform.\n\nThe prototype was well-received by the clients, who appreciated the thoughtful design and attention to user needs. It served as a strong foundation for potential future development and implementation of the FUTAID platform.",
+    prompt: "Describe the delivered prototype and project outcome.",
+  },
+  {
+    heading: "What I would do next",
+    body: "With more time and access to students, I would conduct further usability testing to evaluate how easily users can navigate the platform, complete key tasks and understand the healthcare guidance provided. Feedback from these sessions would help identify areas where the experience could be simplified or improved.\n\nI would also work more closely with healthcare professionals at FUTO Medical Centre to validate the doctor discovery, appointment and consultation workflows, as well as the accuracy and safety of the AI-assisted symptom guidance.\n\nFinally, I would explore how the platform could be developed into a functional product, with reliable backend services, secure handling of health information and integration with the university's healthcare services.",
+    prompt: "What would you improve with more time and access to real users?",
+  },
+],
+  },
+  {
+    slug: "yumrush",
+    name: "Yumrush",
+    kind: "Food delivery app",
+    context: "Independent concept",
+    summary:
+      "A food delivery concept that follows an order from finding a restaurant through to tracking it and getting help.",
+    features: [
+  "Account registration and sign-in",
+  "Restaurant and food discovery",
+  "Food details and customisation",
+  "Cart management",
+  "Checkout and payment selection",
+  "Order confirmation",
+  "Live delivery tracking",
+  "Customer support messaging",
+  "User profile and order history",
+],
+    process: [
+  "Product concept exploration",
+  "User flow planning",
+  "Digital wireframing",
+  "High-fidelity UI design",
+  "Interactive prototyping",
+  "Motion and interaction design",
+],
+    prototypeUrl: "https://www.figma.com/proto/uCSfOXPviJSwm9qcVxRCar/Yumrush?node-id=65-41&viewport=287%2C627%2C0.13&t=WI8Y6Lg4Kx6vkxFH-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=106%3A243&show-proto-sidebar=1&page-id=3%3A3",
+    tone: "ink",
+    galleries: [
+  {
+    title: "Digital wireframes",
+    description:
+      "I translated the initial user flows into digital wireframes, exploring the structure, layout and content hierarchy of key screens before developing the high-fidelity interface.",
+    prefix: "wireframe",
+  },
+],
+    
+sections: [
+  {
+    heading: "The problem",
+    body: `Ordering food online involves several connected steps, from discovering restaurants and choosing meals to making payments and tracking deliveries.
+
+I explored how these steps could come together in a simple, visually engaging mobile experience. The goal was to create a food delivery interface that makes browsing meals, customising orders and completing purchases feel straightforward.
+
+Yumrush was conceived as a way to bring these activities into one organised experience, while keeping important actions such as order tracking and customer support easily accessible.`,
+    prompt: "",
+  },
+  {
+    heading: "My role",
+    body: `Yumrush was an independent product design concept that I developed from initial exploration through to an interactive prototype.
+
+I worked on defining the product experience, planning the key user journeys, translating those journeys into digital wireframes and developing the final high-fidelity interface.
+
+My design work covered the major stages of the ordering experience, including account creation, restaurant discovery, meal selection, cart management, checkout, delivery tracking and customer support.
+
+I also explored visual consistency, interaction states and motion through the prototype, including an animated splash screen.`,
+    prompt: "",
+  },
+  {
+    heading: "Design approach",
+    body: `I approached Yumrush by exploring familiar food delivery experiences and considering the key steps a customer would need to complete when placing an order.
+
+I mapped out the main user journeys before translating those journeys into digital wireframes. These helped establish the structure, content hierarchy and placement of important interface elements across the different screens.
+
+From there, I developed the high-fidelity interface around a bright coral colour palette, clean layouts, prominent food imagery and clearly differentiated actions.
+
+I also designed the experience to extend beyond placing an order. Features such as order history, customer support messaging, delivery tracking and profile management were included to give the concept a more complete customer journey.`,
+    prompt: "",
+  },
+  {
+    heading: "Outcome",
+    body: `The project resulted in a high-fidelity mobile application prototype covering the core food ordering journey.
+
+The prototype brings together account access, restaurant discovery, meal customisation, cart management, payment selection, order confirmation and delivery tracking. It also includes supporting experiences such as customer support messaging, user profiles and order history.
+
+An animated splash screen adds a motion element to the opening experience, while the overall interface maintains a consistent visual identity through its use of colour, typography and imagery.
+
+Yumrush gave me an opportunity to explore how a multi-step consumer application could be organised into a cohesive and visually engaging experience.`,
+    prompt: "",
+  },
+  {
+    heading: "What I would do next",
+    body: `With more time, I would take Yumrush beyond the initial concept and test the prototype with potential users to understand how easily they can navigate the ordering journey.
+
+I would pay particular attention to the restaurant discovery experience, meal customisation and checkout process, identifying areas where users might hesitate or need clearer feedback.
+
+I would also explore additional interaction details, including order status updates, delivery notifications, payment error states and alternative order scenarios.
+
+Finally, I would investigate how the animated elements and transitions contribute to the experience, ensuring that motion feels purposeful without distracting from the main tasks.
+
+These improvements would help move Yumrush from a visual product concept towards a more thoroughly evaluated and development-ready experience.`,
+    prompt: "",
+  },
+],
+  },
+  {
+    slug: "airbills",
+    name: "Airbills",
+    kind: "Fintech and bill payment redesign",
+    context: "Independent design competition entry",
+    summary:
+      "A redesign of a bill payment platform that handles airtime, data, utilities, transfers and cryptocurrency transactions.",
+    features: ["Airtime", "Data", "Utility payments", "Transfers", "Cryptocurrency transactions"],
+    process: [
+  "Design brief exploration",
+  "Paper wireframing",
+  "High-fidelity UI design",
+  "Interface refinement",
+],
+    prototypeUrl: "",
+    tone: "stone",
+    sections: standardSections(),
+  },
+  {
+    slug: "fitness-app",
+    name: "Fitness App",
+    kind: "Fitness app",
+    context: "Independent personal project",
+    summary: "A personal design project exploring a fitness app, built out as an interactive prototype.",
+    features: [],
+    process: [
+  "Interface design",
+  "Interactive prototyping",
+],
+    prototypeUrl: "", // paste your existing prototype link here
+    tone: "charcoal",
+    sections: standardSections(),
+  },
+];

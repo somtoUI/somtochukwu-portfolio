@@ -1,0 +1,15 @@
+FUTAID CASE STUDY IMAGE GALLERIES
+
+Information architecture:
+  ia-1.png, ia-2.png, ia-3.png, ...
+
+Seven arranged paper wireframes:
+  wireframe-1.png through wireframe-7.png
+
+Final high-fidelity UI screens:
+  screen-1.png, screen-2.png, screen-3.png, ...
+
+Supported formats: PNG, JPG, JPEG, WEBP.
+
+The case study automatically detects all numbered files in each group.
+Keep numbering continuous and do not put spaces in filenames.

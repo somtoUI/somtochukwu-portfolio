@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f3f1ec;
+  --color-ink: #151412;
+  --color-charcoal: #46433e;
+  --color-rule: #cdc8bd;
+  --color-stone: #dedad0;
+  --color-cobalt: #2437d6;
+  --font-display: "Space Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-paper text-ink font-sans antialiased; }
+  h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; }
+  p { text-wrap: pretty; }
+  section[id] { scroll-margin-top: 4rem; }
+  :focus-visible { outline: 2px solid var(--color-cobalt); outline-offset: 3px; }
+  .on-dark :focus-visible { outline-color: #fff; }
+  ::selection { background: var(--color-cobalt); color: #fff; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-[84rem] px-5 sm:px-8 lg:px-12; }
+  .grid12 { @apply grid grid-cols-4 gap-x-4 md:grid-cols-12 md:gap-x-6; }
+  .h-section { @apply text-3xl font-medium tracking-tight sm:text-4xl; }
+  .btn {
+    @apply inline-flex min-h-12 items-center justify-center border border-ink px-6 text-base font-medium transition-colors duration-200;
+  }
+  .btn-solid { @apply bg-ink text-paper hover:border-cobalt hover:bg-cobalt; }
+  .btn-line { @apply hover:bg-ink hover:text-paper; }
+  .link { @apply underline decoration-1 underline-offset-4 transition-colors hover:text-cobalt hover:decoration-2; }
+  .todo { @apply border border-dashed border-charcoal/50 px-4 py-3 text-sm text-charcoal; }
+}
+
+/* Wireframe / interface comparison in the hero */
+.fidelity input[type="range"] { accent-color: var(--color-cobalt); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
