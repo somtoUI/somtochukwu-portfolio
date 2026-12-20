@@ -26,17 +26,23 @@ export function ProjectPreview({ project, wide = false }: { project: Project; wi
           sizes={wide ? "(min-width: 1344px) 1248px, 100vw" : "(min-width: 1344px) 820px, (min-width: 768px) 66vw, 100vw"}
           className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
         />
-        {(project.slug === "futaid" || project.slug === "yumrush") && (
-          <span
-            className={`pointer-events-none absolute left-8 top-8 z-10 font-display text-[clamp(3rem,8vw,7rem)] font-bold leading-none tracking-tight ${
-              project.slug === "futaid"
-                ? "text-[#2442D8]"
-                : "text-[#252525]"
-            }`}
-          >
-            {project.name}
-          </span>
-        )}
+        
+          {(project.slug === "futaid" ||
+            project.slug === "yumrush" ||
+            project.slug === "airbills") && (
+            <span
+              className={`pointer-events-none absolute left-8 top-8 z-10 font-display text-[clamp(3rem,8vw,7rem)] font-bold leading-none tracking-tight ${
+                project.slug === "futaid"
+                  ? "text-[#2442D8]"
+                  : project.slug === "airbills"
+                  ? "text-[#FF6A00]"
+                  : "text-[#252525]"
+              }`}
+            >
+              {project.name}
+            </span>
+          )}
+
       </div>
     );
   }

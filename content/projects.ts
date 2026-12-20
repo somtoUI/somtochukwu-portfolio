@@ -220,16 +220,112 @@ These improvements would help move Yumrush from a visual product concept towards
     context: "Independent design competition entry",
     summary:
       "A redesign of a bill payment platform that handles airtime, data, utilities, transfers and cryptocurrency transactions.",
-    features: ["Airtime", "Data", "Utility payments", "Transfers", "Cryptocurrency transactions"],
-    process: [
+    
+features: [
+  "Airtime and mobile data",
+  "Electricity and utility payments",
+  "TV subscriptions and exam pins",
+  "Bulk payments and transfers",
+  "Cryptocurrency transactions",
+  "Wallet management and QR payments",
+  "Transaction history and reversals",
+],
+
+process: [
   "Design brief exploration",
+  "Information architecture",
+  "User flow mapping",
   "Paper wireframing",
   "High-fidelity UI design",
+  "Interactive prototyping",
   "Interface refinement",
 ],
+
     prototypeUrl: "",
     tone: "stone",
-    sections: standardSections(),
+    
+sections: [
+  {
+    heading: "The problem",
+    body: `Managing everyday payments and digital assets can involve switching between multiple services and platforms. Users may need separate solutions for airtime, data, utility bills, subscriptions and cryptocurrency transactions.
+
+Airbills explores how these different financial activities could be brought together in one mobile experience. The design also considers situations that require more than a straightforward payment, such as sending payments to multiple recipients and handling failed or delayed transactions.
+
+The challenge was to organise these different capabilities into an experience that feels accessible, structured and easy to navigate.`,
+    prompt: "",
+  },
+  {
+    heading: "My role",
+    body: `I independently worked on the product's interface design, taking the concept from initial exploration through wireframing and high-fidelity UI design to interactive prototyping.
+
+My work involved exploring the product requirements, planning the screen structure and key user journeys, sketching early layouts, designing the final interfaces and connecting screens into an interactive prototype.
+
+I also reconstructed the information architecture to document the app's major sections, navigation structure and key user flows.`,
+    prompt: "",
+  },
+  {
+    heading: "Research and insights",
+    body: `I explored the requirements of the product and examined how its different services could be organised within a single application.
+
+One important consideration was the range of activities the app needed to support. Everyday bill payments, cryptocurrency operations, bulk transfers and transaction management each required different inputs and interactions.
+
+This informed the need for clearly separated service categories, recognisable provider options and consistent interaction patterns across the experience.
+
+I also identified the importance of giving users visibility into transaction outcomes, particularly when a payment fails or requires further attention.`,
+    prompt: "",
+  },
+  {
+    heading: "Design decisions",
+    body: `I made several design decisions to help bring the different parts of Airbills together:
+
+A dark visual interface with orange accents was used to establish a consistent visual identity and give primary actions and active states clear emphasis.
+
+I organised the main services into distinct categories, making it easier to find specific payment options without overwhelming the dashboard.
+
+For bulk payments, I designed a three-step flow covering recipient selection, payment configuration and confirmation. This separates a more complex task into manageable stages.
+
+I also introduced a dedicated reversals area with transaction status tracking, giving users a clear way to follow the progress of eligible reversal requests.
+
+Throughout the interface, I used recognisable provider logos, reusable selection patterns and familiar controls to maintain consistency.`,
+    prompt: "",
+  },
+  {
+    heading: "Outcome",
+    body: `The project resulted in a comprehensive mobile UI design for Airbills, covering wallet onboarding, everyday bill payments, cryptocurrency features, bulk transfers, transaction history and reversal requests.
+
+I produced the initial paper wireframes, high-fidelity interface screens, interactive prototype and an information architecture documenting the product's structure and key journeys.
+
+The final design brings the different service areas together under one visual system and demonstrates how the proposed experience would work across its major interactions.`,
+    prompt: "",
+  },
+  {
+    heading: "What I would do next",
+    body: `If I were taking Airbills further, I would validate the experience with users to understand how easily they can navigate between its different services and complete important tasks.
+
+I would also explore the less straightforward interaction states in greater depth, particularly payment confirmation, failed transactions, pending payments and recovery flows for individual bill purchases.
+
+Accessibility would be another area of focus, including colour contrast, text readability and making important actions easy to identify.
+
+Finally, I would work towards testing the experience with realistic transaction scenarios and refining the interface based on what those tests reveal.`,
+    prompt: "",
+  },
+],
+
+
+galleries: [
+  {
+    title: "Information architecture",
+    description:
+      "I mapped out the structure of Airbills to organise its features and define how users would navigate between different sections. The architecture covers onboarding and wallet setup, the dashboard, bill payments, bulk transfers, transactions, and other key features.",
+    prefix: "ia",
+  },
+  {
+    title: "Early paper wireframes",
+    description:
+      "I started with hand-drawn paper wireframes to explore screen layouts, establish content hierarchy, and plan the interactions across key user journeys before moving into the final interface design.",
+    prefix: "wireframe",
+  },
+],
   },
   {
     slug: "fitness-app",
