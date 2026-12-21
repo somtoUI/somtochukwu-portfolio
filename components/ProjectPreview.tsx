@@ -27,22 +27,25 @@ export function ProjectPreview({ project, wide = false }: { project: Project; wi
           className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
         />
         
+          
           {(project.slug === "futaid" ||
             project.slug === "yumrush" ||
-            project.slug === "airbills") && (
+            project.slug === "airbills" ||
+            project.slug === "fitness-app") && (
             <span
-              className={`pointer-events-none absolute left-8 top-8 z-10 font-display text-[clamp(3rem,8vw,7rem)] font-bold leading-none tracking-tight ${
+              className={`pointer-events-none absolute left-8 top-8 z-10 font-display text-[clamp(3rem,8vw,6rem)] font-semibold leading-none tracking-tight ${
                 project.slug === "futaid"
                   ? "text-[#2442D8]"
                   : project.slug === "airbills"
                   ? "text-[#FF6A00]"
+                  : project.slug === "fitness-app"
+                  ? "text-[#FF875A]"
                   : "text-[#252525]"
               }`}
             >
               {project.name}
             </span>
           )}
-
       </div>
     );
   }

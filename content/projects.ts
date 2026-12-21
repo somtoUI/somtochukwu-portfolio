@@ -327,19 +327,103 @@ galleries: [
   },
 ],
   },
+
+{
+  slug: "fitness-app",
+  name: "ActiveLife",
+  kind: "Fitness & wellness app",
+  context: "Independent personal project · 10-day design challenge",
+
+  summary:
+    "ActiveLife is a personal fitness app concept designed to help users discover workouts, monitor their daily activity, track fitness goals and stay motivated through progress insights. The project explores how workout discovery, activity tracking and personal fitness management can come together in one experience.",
+
+  features: [
+    "Personalised fitness dashboard and daily activity tracking",
+    "Workout discovery and exercise categories",
+    "Workout programmes and exercise details",
+    "Daily, weekly and monthly progress tracking",
+    "Calorie milestones and personal fitness goals",
+    "Light, dark and system-default themes",
+    "Personal profile and workout settings",
+  ],
+
+  process: [
+    "Independent concept development",
+    "Interface exploration and screen design",
+    "High-fidelity UI design",
+    "Interactive prototyping",
+    "Light and dark theme exploration",
+  ],
+
+  prototypeUrl: "https://www.figma.com/proto/mwvJhnPh7t9eJsXz8bK8cI/ActiveLife?node-id=128-4226&viewport=266%2C21%2C0.15&t=wE8m0tu6cVNt4Pal-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=9%3A73&show-proto-sidebar=1&page-id=9%3A72",
+
+  tone: "charcoal",
+  
+sections: [
   {
-    slug: "fitness-app",
-    name: "Fitness App",
-    kind: "Fitness app",
-    context: "Independent personal project",
-    summary: "A personal design project exploring a fitness app, built out as an interactive prototype.",
-    features: [],
-    process: [
-  "Interface design",
-  "Interactive prototyping",
-],
-    prototypeUrl: "", // paste your existing prototype link here
-    tone: "charcoal",
-    sections: standardSections(),
+    heading: "The concept",
+    body: `ActiveLife started as an independent design exercise during a self-directed 10-day design challenge. I wanted to explore different product ideas and challenge myself to design interfaces across different categories.
+
+The fitness app concept was one of the ideas I chose to explore. The goal was to create a mobile experience that could help people keep track of their physical activity, discover workouts and stay motivated as they worked towards their fitness goals.
+
+I envisioned ActiveLife as a central place where users could monitor their daily activity, explore exercises, review their progress and manage their fitness routines.`,
+    prompt: "",
   },
+  {
+    heading: "My role",
+    body: `I independently developed the concept and handled the UI/UX design, from exploring the product's interface to creating the high-fidelity screens and interactive prototype.
+
+My work covered the dashboard, workout discovery experience, progress tracking, personal goals, account settings and theme preferences.
+
+This was a self-initiated project, so I made the design decisions and explored the experience independently.`,
+    prompt: "",
+  },
+  {
+    heading: "Design approach",
+    body: `I approached the experience by organising the main activities around four key areas: Dashboard, Workout, Progress and My Account.
+
+The dashboard gives users a quick overview of their daily activity, including steps, calories burned and weekly goals. The Workout section focuses on discovering exercises through categories and visual workout cards.
+
+The Progress section presents activity insights through daily, weekly and monthly views, alongside calorie milestones and personal goals. The account area brings together profile information, workout metrics and personal settings.
+
+I also explored both light and dark appearances to give users more control over how they experience the interface.`,
+    prompt: "",
+  },
+  {
+    heading: "Design decisions",
+    body: `One of the main decisions was to make the dashboard information-led. Rather than presenting users with a long list of activities, I used cards and visual indicators to bring important fitness information into focus.
+
+For workout discovery, I explored image-led cards to make different exercises easier to browse and recognise.
+
+Progress tracking uses charts, milestone indicators and goal progress bars to make activity information easier to understand at a glance.
+
+I also included a theme preference that allows users to switch between Light, Dark and System Default. This was an important part of exploring personalisation within the experience.
+
+The dark interface uses orange accents to draw attention to important metrics and actions, while the light version offers a brighter alternative without changing the overall structure.`,
+    prompt: "",
+  },
+  {
+    heading: "Outcome",
+    body: `The project resulted in a multi-screen fitness app concept with an interactive prototype covering the main areas of the experience.
+
+I explored how workout discovery, daily activity monitoring, progress tracking and personal settings could work together within one mobile application.
+
+Although this was an early independent design project, it gave me an opportunity to practise translating a product idea into a more complete interface and explore how visual hierarchy, navigation and personalisation contribute to the overall experience.`,
+    prompt: "",
+  },
+  {
+    heading: "What I would do next",
+    body: `If I were to revisit ActiveLife, I would begin by developing a clearer information architecture and mapping the main user journeys before refining the interface.
+
+I would also conduct user research to better understand how people track their fitness activities, discover workouts and set realistic goals.
+
+Another area I would explore is the workout experience itself, including more detailed exercise instructions, workout sessions and activity completion states.
+
+Finally, I would test the prototype with potential users to identify usability issues and understand where the experience could be improved.`,
+    prompt: "",
+  },
+],
+
+},
+
 ];
