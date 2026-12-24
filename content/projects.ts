@@ -358,6 +358,16 @@ galleries: [
   prototypeUrl: "https://www.figma.com/proto/mwvJhnPh7t9eJsXz8bK8cI/ActiveLife?node-id=128-4226&viewport=266%2C21%2C0.15&t=wE8m0tu6cVNt4Pal-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=9%3A73&show-proto-sidebar=1&page-id=9%3A72",
 
   tone: "charcoal",
+
+
+galleries: [
+  {
+    title: "Information architecture",
+    description:
+      "I reconstructed the information architecture to document how ActiveLife's main sections, features and navigation connect. It provides an overview of the dashboard, workout discovery, progress tracking and account settings.",
+    prefix: "ia",
+  },
+],
   
 sections: [
   {
