@@ -332,7 +332,7 @@ galleries: [
   slug: "fitness-app",
   name: "ActiveLife",
   kind: "Fitness & wellness app",
-  context: "Independent personal project · 10-day design challenge",
+  context: "Independent personal project · Part of a 10-day design challenge",
 
   summary:
     "ActiveLife is a personal fitness app concept designed to help users discover workouts, monitor their daily activity, track fitness goals and stay motivated through progress insights. The project explores how workout discovery, activity tracking and personal fitness management can come together in one experience.",

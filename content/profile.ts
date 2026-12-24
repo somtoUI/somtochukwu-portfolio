@@ -12,7 +12,8 @@ export const profile = {
   about: [
   "I'm a Computer Science graduate from the Federal University of Technology, Owerri, and a Product and UI/UX Designer interested in creating useful, intuitive digital experiences.",
   "My design process begins with understanding people and their problems. I enjoy researching, exploring ideas, structuring information, and translating insights into thoughtful interfaces and interactive prototypes.",
-  "Beyond product design, I have experience in graphic design, and I enjoy playing the piano and exploring music."
+  "I also explore AI-assisted workflows and web development, using emerging tools and technologies to support product thinking, accelerate ideation, and bring digital experiences to life.",
+  "Beyond product design, I have experience in graphic design and digital entrepreneurship, and I enjoy exploring music and playing the guitar."
 ],
   cv: {
     // Replace this file in /public/cv, keeping the same name (or change the path here).
